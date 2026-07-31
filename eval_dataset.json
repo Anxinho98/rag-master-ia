@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q01",
+    "question": "¿Qué es el algoritmo DBSCAN y en qué se basa para formar clusters?",
+    "ground_truth": "DBSCAN es un algoritmo de clustering basado en densidad. Agrupa puntos que están muy juntos entre sí (alta densidad) y marca como ruido los puntos que quedan en regiones de baja densidad, a diferencia de K-means, no necesita que se especifique el número de clusters de antemano.",
+    "asignatura_esperada": "no_supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q02",
+    "question": "¿Cómo funciona el algoritmo K-means?",
+    "ground_truth": "K-means es un algoritmo de clustering que divide los datos en K grupos, asignando cada punto al centroide más cercano y recalculando los centroides de forma iterativa hasta que la asignación converge.",
+    "asignatura_esperada": "no_supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q03",
+    "question": "¿Para qué sirve PCA (análisis de componentes principales)?",
+    "ground_truth": "PCA es una técnica de reducción de dimensionalidad lineal que transforma las variables originales en un conjunto menor de componentes que capturan la mayor varianza posible de los datos.",
+    "asignatura_esperada": "no_supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q04",
+    "question": "¿Qué es un árbol de decisión y cómo se usa para clasificar?",
+    "ground_truth": "Un árbol de decisión es un modelo que representa una partición recursiva del espacio de instancias mediante nodos de decisión basados en los valores de los atributos, hasta llegar a nodos hoja que asignan una clase.",
+    "asignatura_esperada": "supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q05",
+    "question": "¿Qué es Random Forest y por qué suele mejorar a un único árbol de decisión?",
+    "ground_truth": "Random Forest es un método de ensemble que combina muchos árboles de decisión entrenados sobre subconjuntos aleatorios de datos y variables, y agrega sus predicciones (votación o media), lo que reduce el sobreajuste frente a un único árbol.",
+    "asignatura_esperada": "supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q06",
+    "question": "¿En qué se basa el clasificador Naïve Bayes?",
+    "ground_truth": "Naïve Bayes es un clasificador probabilístico basado en el teorema de Bayes que asume independencia entre los atributos dado el valor de la clase, y clasifica eligiendo la clase con mayor probabilidad a posteriori.",
+    "asignatura_esperada": "supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q07",
+    "question": "¿Qué son las máquinas de vectores de soporte (SVM)?",
+    "ground_truth": "Las SVM son un algoritmo de clasificación que busca el hiperplano que separa las clases maximizando el margen entre ellas, pudiendo usar funciones kernel para separar datos no linealmente separables.",
+    "asignatura_esperada": "supervisado",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q08",
+    "question": "¿Qué es el etiquetado morfosintáctico (POS tagging)?",
+    "ground_truth": "El POS tagging es la tarea de asignar a cada palabra de un texto su categoría gramatical (sustantivo, verbo, adjetivo, etc.) en función de su forma y del contexto en el que aparece.",
+    "asignatura_esperada": "pln",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q09",
+    "question": "¿Qué información aporta el análisis sintáctico de una frase?",
+    "ground_truth": "El análisis sintáctico determina la estructura gramatical de una frase, identificando cómo se relacionan sus componentes (sujeto, predicado, sintagmas) normalmente mediante un árbol sintáctico.",
+    "asignatura_esperada": "pln",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q10",
+    "question": "¿Qué caracteriza a un agente conversacional?",
+    "ground_truth": "Un agente conversacional es un sistema diseñado para mantener una interacción en lenguaje natural con un usuario, interpretando su entrada y generando respuestas coherentes con el contexto de la conversación.",
+    "asignatura_esperada": "pln",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q11",
+    "question": "¿Cómo funciona el algoritmo de búsqueda A*?",
+    "ground_truth": "A* es un algoritmo de búsqueda informada que combina el coste real desde el inicio hasta un nodo (g) con una heurística que estima el coste restante hasta el objetivo (h), expandiendo siempre el nodo con menor f=g+h, garantizando encontrar la solución óptima si la heurística es admisible.",
+    "asignatura_esperada": "razonamiento",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q12",
+    "question": "¿Qué es un sistema de planificación basado en STRIPS?",
+    "ground_truth": "STRIPS es un lenguaje/formalismo de representación de problemas de planificación que describe acciones mediante precondiciones y efectos (añadir/eliminar hechos), usado para generar secuencias de acciones que llevan de un estado inicial a un estado objetivo.",
+    "asignatura_esperada": "razonamiento",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q13",
+    "question": "¿Qué diferencia a la planificación multiagente de la planificación de un único agente?",
+    "ground_truth": "La planificación multiagente implica coordinar las acciones de varios agentes que pueden tener objetivos propios o compartidos, gestionando posibles conflictos, dependencias entre sus acciones y comunicación entre ellos, algo que no existe en la planificación de un solo agente.",
+    "asignatura_esperada": "razonamiento",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q14",
+    "question": "¿Qué es una red neuronal convolucional (CNN) y para qué se usa principalmente?",
+    "ground_truth": "Una CNN es una arquitectura de red neuronal que usa capas convolucionales para extraer características espaciales locales de los datos (típicamente imágenes), seguidas de capas de pooling y capas totalmente conectadas, y se usa sobre todo en visión por computador.",
+    "asignatura_esperada": "redes",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q15",
+    "question": "¿Qué problema resuelven las redes neuronales recurrentes (RNN) frente a las redes feedforward?",
+    "ground_truth": "Las RNN están diseñadas para procesar secuencias de datos, manteniendo un estado interno que captura información de pasos anteriores, lo que les permite modelar dependencias temporales que una red feedforward normal no puede capturar.",
+    "asignatura_esperada": "redes",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q16",
+    "question": "¿Cómo funciona una GAN (red generativa antagónica)?",
+    "ground_truth": "Una GAN está compuesta por dos redes, un generador que crea datos sintéticos y un discriminador que intenta distinguir datos reales de generados, entrenadas de forma adversaria hasta que el generador produce datos difíciles de distinguir de los reales.",
+    "asignatura_esperada": "redes",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q17",
+    "question": "¿Qué caracteriza al método científico aplicado a la investigación en inteligencia artificial?",
+    "ground_truth": "El método científico en IA implica formular una hipótesis o pregunta de investigación, diseñar experimentos reproducibles para contrastarla, analizar los resultados de forma objetiva y comunicar las conclusiones a la comunidad científica, habitualmente mediante publicaciones revisadas por pares.",
+    "asignatura_esperada": "investigacion",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q18",
+    "question": "¿Qué implicaciones éticas se plantean en la aplicación de la inteligencia artificial?",
+    "ground_truth": "Entre las implicaciones éticas de la IA se incluyen el sesgo y la discriminación en los modelos, la privacidad de los datos, la transparencia y explicabilidad de las decisiones automatizadas, la responsabilidad legal ante errores del sistema, y el impacto social y laboral de la automatización.",
+    "asignatura_esperada": "investigacion",
+    "fuera_de_corpus": false
+  },
+  {
+    "id": "q19",
+    "question": "¿Qué opina el máster sobre los avances recientes en computación cuántica?",
+    "ground_truth": "No hay información en los apuntes del máster sobre computación cuántica; no es un tema tratado en el temario.",
+    "asignatura_esperada": null,
+    "fuera_de_corpus": true
+  },
+  {
+    "id": "q20",
+    "question": "¿Cuál es la mejor receta para hacer una tortilla de patatas?",
+    "ground_truth": "No hay información en los apuntes del máster sobre recetas de cocina; no es un tema tratado en el temario.",
+    "asignatura_esperada": null,
+    "fuera_de_corpus": true
+  }
+]

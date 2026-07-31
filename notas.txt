@@ -1,0 +1,16 @@
+rag-master-ia/
+├── data/
+│   ├── raw/              # PDFs originales por asignatura
+│   └── processed/        # chunks + metadata (json/parquet)
+├── src/
+│   ├── ingestion.py      # extracción + chunking
+│   ├── embeddings.py
+│   ├── vectorstore.py    # Chroma
+│   ├── retrieval.py      # incluye filtered retrieval
+│   ├── generation.py     # LangGraph + Ollama
+│   └── evaluation.py     # RAGAS
+├── notebooks/
+│   └── evaluacion_comparativa.ipynb   # con vs sin filtrado
+├── app.py                # interfaz (Streamlit, por ejemplo)
+├── requirements.txt
+└── README.md

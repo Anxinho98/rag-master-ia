@@ -1,0 +1,23 @@
+# Datos y PDFs (no subir apuntes con copyright ni bases de datos pesadas)
+data/raw/
+data/processed/
+data/chroma/
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entornos / secretos
+.env
